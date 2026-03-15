@@ -12,7 +12,7 @@
 **Beta / TestFlight**: coming soon
 
 ## Community
-Join the discussion on Reddit: [r/Nuvio](https://reddit.com/r/Novio)
+Join the discussion on Reddit: [r/Novio](https://reddit.com/r/Novio)
 
 ☕ **Buy me a coffee / Support the dev**: https://ko-fi.com/zeroq
 
