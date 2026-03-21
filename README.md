@@ -1,8 +1,8 @@
 # Novio for Apple TV
+## Features<img width="1176" height="572" alt="Untitled4" src="https://github.com/user-attachments/assets/22dcb40b-45fa-4c31-8ea2-4b2a7f7037de" />
 
 **The best Stremio-style media player for tvOS** — beautiful interface, Stremio addons support, free & open source.
 
-## Features
 - ✅ Full Stremio addon support
 - ✅ Native tvOS design (Focus navigation, Siri Remote)
 - ✅ Library management & content discovery
